@@ -26,9 +26,9 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-	implementation "com.terraformersmc:modmenu:21.0.0"
-	implementation "me.shedaniel.cloth:cloth-config-fabric:26.3.158"
-	implementation "dev.isxander:yet-another-config-lib:3.9.7+26.3-fabric"
+	implementation "com.terraformersmc:modmenu:22.0.0-rc.3"
+	implementation "me.shedaniel.cloth:cloth-config-fabric:26.4.173"
+	implementation "dev.isxander:yet-another-config-lib:3.9.12+26.4-fabric"
 
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }

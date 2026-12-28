@@ -39,7 +39,7 @@ public class HitDistanceClient implements ClientModInitializer {
 		HudElementRegistry.attachElementBefore(
 				VanillaHudElements.CHAT,
 				Identifier.fromNamespaceAndPath(MOD_ID, "warn_text"),
-				(graphics, tickCounter) -> {
+				graphics -> {
 					if (warnText.text != null && !warnText.text.isEmpty()) {
 						warnText.render(graphics);
 					}
